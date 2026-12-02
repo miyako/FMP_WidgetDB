@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="FMP_WidgetDB" uuid="B0000000000000000000000000000000" collation_locale="ja">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="Products" uuid="A0010000000000000000000000000000" id="1">
+		<field name="id" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0010002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="name" uuid="F0010003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">製品名</comment>
+			</field_extra>
+		</field>
+		<field name="model" uuid="F0010004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">型番</comment>
+			</field_extra>
+		</field>
+		<field name="notes" uuid="F0010005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<field name="image" uuid="F0010006000000000000000000000000" type="12" id="6">
+			<field_extra>
+				<comment format="text">画像 (container; not exported by fmptools)</comment>
+			</field_extra>
+		</field>
+		<field name="imageName" uuid="F0010007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">画像名</comment>
+			</field_extra>
+		</field>
+		<field name="sortOrder" uuid="F0010008000000000000000000000000" type="4" id="8">
+			<field_extra>
+				<comment format="text">SortNum</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0010009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F001000A000000000000000000000000" type="14" id="10">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0010001000000000000000000000000"/>
+	</table>
+	<table name="Parts" uuid="A0020000000000000000000000000000" id="2">
+		<field name="id" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0020002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="name" uuid="F0020003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">部品名</comment>
+			</field_extra>
+		</field>
+		<field name="model" uuid="F0020004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">型番</comment>
+			</field_extra>
+		</field>
+		<field name="item" uuid="F0020005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">品目</comment>
+			</field_extra>
+		</field>
+		<field name="minStock" uuid="F0020006000000000000000000000000" type="4" id="6">
+			<field_extra>
+				<comment format="text">最低在庫数</comment>
+			</field_extra>
+		</field>
+		<field name="material" uuid="F0020007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">材質</comment>
+			</field_extra>
+		</field>
+		<field name="drawingNo" uuid="F0020008000000000000000000000000" type="14" id="8">
+			<field_extra>
+				<comment format="text">図番</comment>
+			</field_extra>
+		</field>
+		<field name="manufacturer" uuid="F0020009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">メーカー名</comment>
+			</field_extra>
+		</field>
+		<field name="spec" uuid="F002000A000000000000000000000000" type="14" id="10">
+			<field_extra>
+				<comment format="text">仕様</comment>
+			</field_extra>
+		</field>
+		<field name="unitPrice" uuid="F002000B000000000000000000000000" type="6" id="11">
+			<field_extra>
+				<comment format="text">単価</comment>
+			</field_extra>
+		</field>
+		<field name="category" uuid="F002000C000000000000000000000000" type="14" id="12">
+			<field_extra>
+				<comment format="text">分類 (FileMaker value list; list contents not extractable)</comment>
+			</field_extra>
+		</field>
+		<field name="notes" uuid="F002000D000000000000000000000000" type="14" id="13">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<field name="photo" uuid="F002000E000000000000000000000000" type="12" id="14">
+			<field_extra>
+				<comment format="text">写真 (container; not exported by fmptools)</comment>
+			</field_extra>
+		</field>
+		<field name="sortOrder" uuid="F002000F000000000000000000000000" type="4" id="15">
+			<field_extra>
+				<comment format="text">SortNum</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0020010000000000000000000000000" type="14" id="16">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F0020011000000000000000000000000" type="14" id="17">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0020001000000000000000000000000"/>
+	</table>
+	<table name="StockMoves" uuid="A0030000000000000000000000000000" id="3">
+		<field name="id" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0030002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="partID" uuid="F0030003000000000000000000000000" type="4" id="3">
+			<field_extra>
+				<comment format="text">主キー_部品 (0 = orphan: the referenced part was deleted in the source)</comment>
+			</field_extra>
+		</field>
+		<field name="typeID" uuid="F0030004000000000000000000000000" type="4" id="4">
+			<field_extra>
+				<comment format="text">ステータス_id (1=使用個数, 2=追加個数)</comment>
+			</field_extra>
+		</field>
+		<field name="moveDate" uuid="F0030005000000000000000000000000" type="8" id="5">
+			<field_extra>
+				<comment format="text">実行日</comment>
+			</field_extra>
+		</field>
+		<field name="qtyAdded" uuid="F0030006000000000000000000000000" type="4" id="6">
+			<field_extra>
+				<comment format="text">追加個数</comment>
+			</field_extra>
+		</field>
+		<field name="qtyUsed" uuid="F0030007000000000000000000000000" type="4" id="7">
+			<field_extra>
+				<comment format="text">使用個数</comment>
+			</field_extra>
+		</field>
+		<field name="balance" uuid="F0030008000000000000000000000000" type="4" id="8">
+			<field_extra>
+				<comment format="text">個数残高 (per-row signed delta: qtyAdded - qtyUsed)</comment>
+			</field_extra>
+		</field>
+		<field name="handler" uuid="F0030009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">担当者</comment>
+			</field_extra>
+		</field>
+		<field name="notes" uuid="F003000A000000000000000000000000" type="14" id="10">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<field name="executedAt" uuid="F003000B000000000000000000000000" type="14" id="11">
+			<field_extra>
+				<comment format="text">点検実行タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="addedDate" uuid="F003000C000000000000000000000000" type="8" id="12">
+			<field_extra>
+				<comment format="text">追加日 (empty in the source dump)</comment>
+			</field_extra>
+		</field>
+		<field name="usedDate" uuid="F003000D000000000000000000000000" type="8" id="13">
+			<field_extra>
+				<comment format="text">使用日 (empty in the source dump)</comment>
+			</field_extra>
+		</field>
+		<field name="partFmRef" uuid="F003000E000000000000000000000000" type="10" limiting_length="255" id="14">
+			<field_extra>
+				<comment format="text">主キー_部品 verbatim token (provenance; differs from partID=0 on orphan rows)</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F003000F000000000000000000000000" type="14" id="15">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F0030010000000000000000000000000" type="14" id="16">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0030001000000000000000000000000"/>
+	</table>
+	<table name="MoveTypes" uuid="A0040000000000000000000000000000" id="4">
+		<field name="id" uuid="F0040001000000000000000000000000" type="4" unique="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">ID (1=使用個数, 2=追加個数)</comment>
+			</field_extra>
+		</field>
+		<field name="label" uuid="F0040002000000000000000000000000" type="14" id="2">
+			<field_extra>
+				<comment format="text">種類名</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0040001000000000000000000000000"/>
+	</table>
+	<table name="Suppliers" uuid="A0050000000000000000000000000000" id="5">
+		<field name="id" uuid="F0050001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0050002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="name" uuid="F0050003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">仕入先名</comment>
+			</field_extra>
+		</field>
+		<field name="zip" uuid="F0050004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">郵便番号</comment>
+			</field_extra>
+		</field>
+		<field name="address" uuid="F0050005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">住所</comment>
+			</field_extra>
+		</field>
+		<field name="addressMore" uuid="F0050006000000000000000000000000" type="14" id="6">
+			<field_extra>
+				<comment format="text">番地以降</comment>
+			</field_extra>
+		</field>
+		<field name="building" uuid="F0050007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">建物</comment>
+			</field_extra>
+		</field>
+		<field name="phone" uuid="F0050008000000000000000000000000" type="14" id="8">
+			<field_extra>
+				<comment format="text">電話番号</comment>
+			</field_extra>
+		</field>
+		<field name="fax" uuid="F0050009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">ファックス番号</comment>
+			</field_extra>
+		</field>
+		<field name="mobile" uuid="F005000A000000000000000000000000" type="14" id="10">
+			<field_extra>
+				<comment format="text">携帯電話</comment>
+			</field_extra>
+		</field>
+		<field name="email" uuid="F005000B000000000000000000000000" type="14" id="11">
+			<field_extra>
+				<comment format="text">メールアドレス</comment>
+			</field_extra>
+		</field>
+		<field name="contact" uuid="F005000C000000000000000000000000" type="14" id="12">
+			<field_extra>
+				<comment format="text">担当者</comment>
+			</field_extra>
+		</field>
+		<field name="notes" uuid="F005000D000000000000000000000000" type="14" id="13">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<field name="image" uuid="F005000E000000000000000000000000" type="12" id="14">
+			<field_extra>
+				<comment format="text">画像 (container; not exported by fmptools)</comment>
+			</field_extra>
+		</field>
+		<field name="sortOrder" uuid="F005000F000000000000000000000000" type="4" id="15">
+			<field_extra>
+				<comment format="text">SortNum</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0050010000000000000000000000000" type="14" id="16">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F0050011000000000000000000000000" type="14" id="17">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0050001000000000000000000000000"/>
+	</table>
+	<table name="ProductParts" uuid="A0060000000000000000000000000000" id="6">
+		<field name="id" uuid="F0060001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0060002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="productID" uuid="F0060003000000000000000000000000" type="4" id="3">
+			<field_extra>
+				<comment format="text">主キー_製品 (0 = orphan)</comment>
+			</field_extra>
+		</field>
+		<field name="partID" uuid="F0060004000000000000000000000000" type="4" id="4">
+			<field_extra>
+				<comment format="text">主キー_部品 (0 = orphan)</comment>
+			</field_extra>
+		</field>
+		<field name="sortOrder" uuid="F0060005000000000000000000000000" type="4" id="5">
+			<field_extra>
+				<comment format="text">SortNum</comment>
+			</field_extra>
+		</field>
+		<field name="productFmRef" uuid="F0060006000000000000000000000000" type="10" limiting_length="255" id="6">
+			<field_extra>
+				<comment format="text">主キー_製品 verbatim token (provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="partFmRef" uuid="F0060007000000000000000000000000" type="10" limiting_length="255" id="7">
+			<field_extra>
+				<comment format="text">主キー_部品 verbatim token (provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0060008000000000000000000000000" type="14" id="8">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F0060009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0060001000000000000000000000000"/>
+	</table>
+	<table name="PartSuppliers" uuid="A0070000000000000000000000000000" id="7">
+		<field name="id" uuid="F0070001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0070002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="partID" uuid="F0070003000000000000000000000000" type="4" id="3">
+			<field_extra>
+				<comment format="text">主キー_部品 (0 = orphan)</comment>
+			</field_extra>
+		</field>
+		<field name="supplierID" uuid="F0070004000000000000000000000000" type="4" id="4">
+			<field_extra>
+				<comment format="text">主キー_仕入先 (0 = orphan)</comment>
+			</field_extra>
+		</field>
+		<field name="sortOrder" uuid="F0070005000000000000000000000000" type="4" id="5">
+			<field_extra>
+				<comment format="text">SortNum</comment>
+			</field_extra>
+		</field>
+		<field name="partFmRef" uuid="F0070006000000000000000000000000" type="10" limiting_length="255" id="6">
+			<field_extra>
+				<comment format="text">主キー_部品 verbatim token (provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="supplierFmRef" uuid="F0070007000000000000000000000000" type="10" limiting_length="255" id="7">
+			<field_extra>
+				<comment format="text">主キー_仕入先 verbatim token (provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0070008000000000000000000000000" type="14" id="8">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F0070009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0070001000000000000000000000000"/>
+	</table>
+	<table name="AppSettings" uuid="A0080000000000000000000000000000" id="8">
+		<field name="id" uuid="F0080001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0080002000000000000000000000000" type="10" limiting_length="255" id="2">
+			<field_extra>
+				<comment format="text">主キー (original FileMaker UUID, provenance)</comment>
+			</field_extra>
+		</field>
+		<field name="companyName" uuid="F0080003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">会社名</comment>
+			</field_extra>
+		</field>
+		<field name="zip" uuid="F0080004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">郵便番号</comment>
+			</field_extra>
+		</field>
+		<field name="address" uuid="F0080005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">住所</comment>
+			</field_extra>
+		</field>
+		<field name="addressMore" uuid="F0080006000000000000000000000000" type="14" id="6">
+			<field_extra>
+				<comment format="text">番地以降</comment>
+			</field_extra>
+		</field>
+		<field name="building" uuid="F0080007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">建物</comment>
+			</field_extra>
+		</field>
+		<field name="phone" uuid="F0080008000000000000000000000000" type="14" id="8">
+			<field_extra>
+				<comment format="text">電話番号</comment>
+			</field_extra>
+		</field>
+		<field name="fax" uuid="F0080009000000000000000000000000" type="14" id="9">
+			<field_extra>
+				<comment format="text">ファックス番号</comment>
+			</field_extra>
+		</field>
+		<field name="website" uuid="F008000A000000000000000000000000" type="14" id="10">
+			<field_extra>
+				<comment format="text">ウェブサイト</comment>
+			</field_extra>
+		</field>
+		<field name="email" uuid="F008000B000000000000000000000000" type="14" id="11">
+			<field_extra>
+				<comment format="text">メールアドレス</comment>
+			</field_extra>
+		</field>
+		<field name="logo" uuid="F008000C000000000000000000000000" type="12" id="12">
+			<field_extra>
+				<comment format="text">ロゴ (container; not exported by fmptools)</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F008000D000000000000000000000000" type="14" id="13">
+			<field_extra>
+				<comment format="text">作成情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<field name="modifiedAt" uuid="F008000E000000000000000000000000" type="14" id="14">
+			<field_extra>
+				<comment format="text">修正情報タイムスタンプ (text)</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="id" field_uuid="F0080001000000000000000000000000"/>
+	</table>
+	<relation uuid="D0010000000000000000000000000000" name_Nto1="part" name_1toN="stockMoves" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0030003000000000000000000000000" name="partID">
+				<table_ref uuid="A0030000000000000000000000000000" name="StockMoves"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="id">
+				<table_ref uuid="A0020000000000000000000000000000" name="Parts"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0020000000000000000000000000000" name_Nto1="type" name_1toN="stockMoves" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0030004000000000000000000000000" name="typeID">
+				<table_ref uuid="A0030000000000000000000000000000" name="StockMoves"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0040001000000000000000000000000" name="id">
+				<table_ref uuid="A0040000000000000000000000000000" name="MoveTypes"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0030000000000000000000000000000" name_Nto1="product" name_1toN="partLinks" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0060003000000000000000000000000" name="productID">
+				<table_ref uuid="A0060000000000000000000000000000" name="ProductParts"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="id">
+				<table_ref uuid="A0010000000000000000000000000000" name="Products"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0040000000000000000000000000000" name_Nto1="part" name_1toN="partLinks" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0060004000000000000000000000000" name="partID">
+				<table_ref uuid="A0060000000000000000000000000000" name="ProductParts"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="id">
+				<table_ref uuid="A0020000000000000000000000000000" name="Parts"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0050000000000000000000000000000" name_Nto1="part" name_1toN="supplierLinks" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0070003000000000000000000000000" name="partID">
+				<table_ref uuid="A0070000000000000000000000000000" name="PartSuppliers"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="id">
+				<table_ref uuid="A0020000000000000000000000000000" name="Parts"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0060000000000000000000000000000" name_Nto1="supplier" name_1toN="supplierLinks" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0070004000000000000000000000000" name="supplierID">
+				<table_ref uuid="A0070000000000000000000000000000" name="PartSuppliers"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0050001000000000000000000000000" name="id">
+				<table_ref uuid="A0050000000000000000000000000000" name="Suppliers"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="7">
+		<field_ref uuid="F0010001000000000000000000000000" name="id">
+			<table_ref uuid="A0010000000000000000000000000000" name="Products"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001000000000000000000000000" type="7">
+		<field_ref uuid="F0020001000000000000000000000000" name="id">
+			<table_ref uuid="A0020000000000000000000000000000" name="Parts"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030001000000000000000000000000" type="7">
+		<field_ref uuid="F0030001000000000000000000000000" name="id">
+			<table_ref uuid="A0030000000000000000000000000000" name="StockMoves"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0030002000000000000000000000000" type="3">
+		<field_ref uuid="F0030003000000000000000000000000" name="partID">
+			<table_ref uuid="A0030000000000000000000000000000" name="StockMoves"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0040001000000000000000000000000" type="7">
+		<field_ref uuid="F0040001000000000000000000000000" name="id">
+			<table_ref uuid="A0040000000000000000000000000000" name="MoveTypes"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0050001000000000000000000000000" type="7">
+		<field_ref uuid="F0050001000000000000000000000000" name="id">
+			<table_ref uuid="A0050000000000000000000000000000" name="Suppliers"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0060001000000000000000000000000" type="7">
+		<field_ref uuid="F0060001000000000000000000000000" name="id">
+			<table_ref uuid="A0060000000000000000000000000000" name="ProductParts"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0060002000000000000000000000000" type="3">
+		<field_ref uuid="F0060003000000000000000000000000" name="productID">
+			<table_ref uuid="A0060000000000000000000000000000" name="ProductParts"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0060003000000000000000000000000" type="3">
+		<field_ref uuid="F0060004000000000000000000000000" name="partID">
+			<table_ref uuid="A0060000000000000000000000000000" name="ProductParts"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0070001000000000000000000000000" type="7">
+		<field_ref uuid="F0070001000000000000000000000000" name="id">
+			<table_ref uuid="A0070000000000000000000000000000" name="PartSuppliers"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0070002000000000000000000000000" type="3">
+		<field_ref uuid="F0070003000000000000000000000000" name="partID">
+			<table_ref uuid="A0070000000000000000000000000000" name="PartSuppliers"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0070003000000000000000000000000" type="3">
+		<field_ref uuid="F0070004000000000000000000000000" name="supplierID">
+			<table_ref uuid="A0070000000000000000000000000000" name="PartSuppliers"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0080001000000000000000000000000" type="7">
+		<field_ref uuid="F0080001000000000000000000000000" name="id">
+			<table_ref uuid="A0080000000000000000000000000000" name="AppSettings"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="true"/>
+	</base_extra>
+</base>

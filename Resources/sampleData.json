@@ -1,0 +1,427 @@
+{
+	"products": [
+		{
+			"fmId": "6FA38EA7-D918-4144-8C4E-E195BCF64B51",
+			"name": "ホースバンド",
+			"model": "1234455",
+			"notes": null,
+			"imageName": null,
+			"sortOrder": 360,
+			"createdAt": "2023-08-23 17:23:46",
+			"modifiedAt": "2023-09-05 17:56:07"
+		},
+		{
+			"fmId": "B0E65470-1869-47EE-AD8E-05F1A7473DC2",
+			"name": "ベアリング",
+			"model": "123456",
+			"notes": null,
+			"imageName": null,
+			"sortOrder": 367,
+			"createdAt": "2023-08-28 21:13:50",
+			"modifiedAt": "2023-09-04 17:38:07"
+		}
+	],
+	"parts": [
+		{
+			"fmId": "73F08275-0654-4BB9-9566-F5E7AB68B069",
+			"name": "ネジ",
+			"model": "N0989",
+			"item": "ネジ0989",
+			"minStock": 1000,
+			"material": null,
+			"drawingNo": null,
+			"manufacturer": null,
+			"spec": null,
+			"unitPrice": 1000,
+			"category": null,
+			"notes": null,
+			"sortOrder": 359,
+			"createdAt": "2023-08-24 12:59:32",
+			"modifiedAt": "2023-09-12 17:00:41"
+		},
+		{
+			"fmId": "2F983257-C309-4CDA-AC63-B92C800429B4",
+			"name": "バネ",
+			"model": null,
+			"item": null,
+			"minStock": null,
+			"material": null,
+			"drawingNo": null,
+			"manufacturer": null,
+			"spec": null,
+			"unitPrice": null,
+			"category": null,
+			"notes": null,
+			"sortOrder": 373,
+			"createdAt": "2023-08-28 21:11:50",
+			"modifiedAt": "2023-08-30 17:27:05"
+		},
+		{
+			"fmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"name": "タッピング",
+			"model": null,
+			"item": null,
+			"minStock": 1000,
+			"material": null,
+			"drawingNo": null,
+			"manufacturer": null,
+			"spec": null,
+			"unitPrice": 500,
+			"category": null,
+			"notes": null,
+			"sortOrder": 374,
+			"createdAt": "2023-08-28 21:14:08",
+			"modifiedAt": "2023-09-12 18:35:58"
+		},
+		{
+			"fmId": "A943160D-59D6-4ACC-A53B-146070044ABC",
+			"name": "テスト",
+			"model": null,
+			"item": null,
+			"minStock": null,
+			"material": null,
+			"drawingNo": null,
+			"manufacturer": null,
+			"spec": null,
+			"unitPrice": null,
+			"category": null,
+			"notes": null,
+			"sortOrder": 378,
+			"createdAt": "2023-08-29 19:45:17",
+			"modifiedAt": "2023-08-30 17:24:36"
+		},
+		{
+			"fmId": "87F36685-98D9-425A-9FA4-131A20CC0CBF",
+			"name": "テスト部品",
+			"model": null,
+			"item": null,
+			"minStock": null,
+			"material": null,
+			"drawingNo": null,
+			"manufacturer": null,
+			"spec": null,
+			"unitPrice": null,
+			"category": null,
+			"notes": null,
+			"sortOrder": 379,
+			"createdAt": "2023-08-29 19:46:54",
+			"modifiedAt": "2023-08-30 17:24:36"
+		}
+	],
+	"moveTypes": [
+		{
+			"id": 1,
+			"label": "使用個数"
+		},
+		{
+			"id": 2,
+			"label": "追加個数"
+		}
+	],
+	"stockMoves": [
+		{
+			"fmId": "8A4DEBF0-B6E4-4070-8259-6C4EBE779FF1",
+			"partFmId": "2F983257-C309-4CDA-AC63-B92C800429B4",
+			"typeId": 2,
+			"moveDate": "2023-08-30",
+			"qtyAdded": 300,
+			"qtyUsed": null,
+			"balance": 300,
+			"handler": "1",
+			"notes": null,
+			"executedAt": "2023-08-30 19:22:20",
+			"addedDate": null,
+			"usedDate": null,
+			"createdAt": "2023-08-30 19:22:14",
+			"modifiedAt": "2023-09-12 18:51:03"
+		},
+		{
+			"fmId": "79E62029-7A78-40D2-9F26-06AF65BC8FD8",
+			"partFmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"typeId": 2,
+			"moveDate": "2023-08-30",
+			"qtyAdded": 500,
+			"qtyUsed": null,
+			"balance": 500,
+			"handler": null,
+			"notes": null,
+			"executedAt": "2023-08-30 19:25:08",
+			"addedDate": null,
+			"usedDate": null,
+			"createdAt": "2023-08-30 19:25:03",
+			"modifiedAt": "2023-09-05 18:10:19"
+		},
+		{
+			"fmId": "016134AB-C634-4582-AFD9-A02796D44001",
+			"partFmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"typeId": 1,
+			"moveDate": "2023-08-30",
+			"qtyAdded": null,
+			"qtyUsed": 30,
+			"balance": -30,
+			"handler": null,
+			"notes": null,
+			"executedAt": "2023-08-30 19:25:15",
+			"addedDate": null,
+			"usedDate": null,
+			"createdAt": "2023-08-30 19:25:09",
+			"modifiedAt": "2023-09-12 18:34:10"
+		},
+		{
+			"fmId": "3E381C79-64EA-4507-922A-D3311A194624",
+			"partFmId": "6F35E66E-FC9C-450C-8A9B-477839604A05",
+			"typeId": 1,
+			"moveDate": "2023-09-05",
+			"qtyAdded": null,
+			"qtyUsed": 50,
+			"balance": -50,
+			"handler": "テスト",
+			"notes": "テスト",
+			"executedAt": "2023-09-05 13:49:44",
+			"addedDate": null,
+			"usedDate": null,
+			"createdAt": "2023-09-05 13:48:11",
+			"modifiedAt": "2023-09-12 18:57:38"
+		},
+		{
+			"fmId": "D57DB95D-0CEB-4941-AE28-6F159A313907",
+			"partFmId": "73F08275-0654-4BB9-9566-F5E7AB68B069",
+			"typeId": 2,
+			"moveDate": "2023-09-05",
+			"qtyAdded": 1000,
+			"qtyUsed": null,
+			"balance": 1000,
+			"handler": null,
+			"notes": null,
+			"executedAt": "2023-09-05 17:55:04",
+			"addedDate": null,
+			"usedDate": null,
+			"createdAt": "2023-09-05 17:54:56",
+			"modifiedAt": "2023-09-05 17:55:04"
+		},
+		{
+			"fmId": "9A64D181-D023-43E2-8D9D-F3DEC345C5B9",
+			"partFmId": "73F08275-0654-4BB9-9566-F5E7AB68B069",
+			"typeId": 1,
+			"moveDate": "2023-09-11",
+			"qtyAdded": null,
+			"qtyUsed": 100,
+			"balance": -100,
+			"handler": null,
+			"notes": null,
+			"executedAt": "2023-09-11 11:08:31",
+			"addedDate": null,
+			"usedDate": null,
+			"createdAt": "2023-09-11 11:08:22",
+			"modifiedAt": "2023-09-11 11:08:31"
+		}
+	],
+	"suppliers": [
+		{
+			"fmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"name": "株式会社データファーム",
+			"zip": "4190202",
+			"address": "静岡県富士市久沢",
+			"addressMore": "55",
+			"building": null,
+			"phone": null,
+			"fax": null,
+			"mobile": null,
+			"email": null,
+			"contact": null,
+			"notes": null,
+			"sortOrder": 2,
+			"createdAt": "2023-08-28 22:24:22",
+			"modifiedAt": "2023-09-12 18:38:55"
+		},
+		{
+			"fmId": "B3A9DD5C-7E64-4928-8A32-A38F13D9C899",
+			"name": "テスト",
+			"zip": null,
+			"address": null,
+			"addressMore": null,
+			"building": null,
+			"phone": null,
+			"fax": null,
+			"mobile": null,
+			"email": null,
+			"contact": null,
+			"notes": null,
+			"sortOrder": 9,
+			"createdAt": "2023-09-05 20:32:28",
+			"modifiedAt": "2023-09-05 20:32:31"
+		}
+	],
+	"productParts": [
+		{
+			"fmId": "A0202488-C1C2-4DA7-ADD5-6ADEB4ADB06E",
+			"productFmId": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"partFmId": "F9C2198F-2D8D-4EDB-BA9C-1423319794B8",
+			"sortOrder": 365,
+			"createdAt": "2023-08-30 15:29:14",
+			"modifiedAt": "2023-08-30 15:29:20"
+		},
+		{
+			"fmId": "EE148702-B635-41E5-9747-B1508783ADFC",
+			"productFmId": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"partFmId": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"sortOrder": 366,
+			"createdAt": "2023-08-30 17:11:33",
+			"modifiedAt": "2023-08-30 17:11:33"
+		},
+		{
+			"fmId": "4E99F24F-C84B-4A69-A65F-E971A56298E1",
+			"productFmId": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"partFmId": "1184F6D7-6423-48B4-885C-6B09312E585C",
+			"sortOrder": 367,
+			"createdAt": "2023-08-30 17:11:33",
+			"modifiedAt": "2023-08-30 17:11:33"
+		},
+		{
+			"fmId": "37A098A0-5CC8-4585-A344-841EBE178143",
+			"productFmId": "D83A805D-D36F-48D4-BF82-4F6B046820C0",
+			"partFmId": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"sortOrder": 368,
+			"createdAt": "2023-08-30 17:14:11",
+			"modifiedAt": "2023-08-30 17:14:11"
+		},
+		{
+			"fmId": "9B79AEDD-6DE2-4389-AECF-4A0802B8A1FB",
+			"productFmId": "6FA38EA7-D918-4144-8C4E-E195BCF64B51",
+			"partFmId": "73F08275-0654-4BB9-9566-F5E7AB68B069",
+			"sortOrder": 369,
+			"createdAt": "2023-08-30 17:25:03",
+			"modifiedAt": "2023-08-30 17:25:03"
+		},
+		{
+			"fmId": "BAA97186-D791-4254-96BB-D6190BD29E82",
+			"productFmId": "6FA38EA7-D918-4144-8C4E-E195BCF64B51",
+			"partFmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"sortOrder": 370,
+			"createdAt": "2023-08-30 17:25:03",
+			"modifiedAt": "2023-08-30 17:25:03"
+		},
+		{
+			"fmId": "15FF10BD-762C-48A7-9535-F13F7E100212",
+			"productFmId": "B0E65470-1869-47EE-AD8E-05F1A7473DC2",
+			"partFmId": "2F983257-C309-4CDA-AC63-B92C800429B4",
+			"sortOrder": 372,
+			"createdAt": "2023-08-30 17:25:12",
+			"modifiedAt": "2023-08-30 17:25:12"
+		},
+		{
+			"fmId": "65A75451-97AB-4655-839D-F531A05B9ED8",
+			"productFmId": "B0E65470-1869-47EE-AD8E-05F1A7473DC2",
+			"partFmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"sortOrder": 373,
+			"createdAt": "2023-08-30 17:25:12",
+			"modifiedAt": "2023-08-30 17:25:12"
+		},
+		{
+			"fmId": "37AC32B7-2B09-4A48-8D2F-5CB2237D9ABB",
+			"productFmId": "6FA38EA7-D918-4144-8C4E-E195BCF64B51",
+			"partFmId": "87F36685-98D9-425A-9FA4-131A20CC0CBF",
+			"sortOrder": 389,
+			"createdAt": "2023-09-12 17:15:40",
+			"modifiedAt": "2023-09-12 17:15:40"
+		}
+	],
+	"partSuppliers": [
+		{
+			"fmId": "53F14730-EF90-47BC-8AC8-03888DD226B7",
+			"partFmId": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"supplierFmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"sortOrder": 362,
+			"createdAt": "2023-08-30 17:04:42",
+			"modifiedAt": "2023-08-30 17:05:30"
+		},
+		{
+			"fmId": "5810335C-AB2D-4350-8939-1A2F02903208",
+			"partFmId": "2F983257-C309-4CDA-AC63-B92C800429B4",
+			"supplierFmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"sortOrder": 363,
+			"createdAt": "2023-08-30 17:25:31",
+			"modifiedAt": "2023-08-30 17:25:31"
+		},
+		{
+			"fmId": "65622B2F-6008-481A-B61C-941F264F91D0",
+			"partFmId": "73F08275-0654-4BB9-9566-F5E7AB68B069",
+			"supplierFmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"sortOrder": 365,
+			"createdAt": "2023-09-05 11:43:10",
+			"modifiedAt": "2023-09-05 13:30:15"
+		},
+		{
+			"fmId": "2891428E-CCC2-448E-A425-65209619D5F3",
+			"partFmId": "6F35E66E-FC9C-450C-8A9B-477839604A05",
+			"supplierFmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"sortOrder": 366,
+			"createdAt": "2023-09-05 13:47:56",
+			"modifiedAt": "2023-09-05 13:47:56"
+		},
+		{
+			"fmId": "34918601-1EB9-4212-A60B-FBDAA6ECDA6B",
+			"partFmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"supplierFmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"sortOrder": 372,
+			"createdAt": "2023-09-05 20:37:41",
+			"modifiedAt": "2023-09-05 20:37:41"
+		},
+		{
+			"fmId": "90679606-AEF3-41E9-97E3-9D3C06E081DC",
+			"partFmId": "345AE204-EB78-43ED-AAE5-700D302B04CC",
+			"supplierFmId": "B3A9DD5C-7E64-4928-8A32-A38F13D9C899",
+			"sortOrder": 373,
+			"createdAt": "2023-09-05 20:37:41",
+			"modifiedAt": "2023-09-05 20:37:41"
+		},
+		{
+			"fmId": "6DB7F682-8937-45CC-AB66-FD3F41761403",
+			"partFmId": "87F36685-98D9-425A-9FA4-131A20CC0CBF",
+			"supplierFmId": "B3A9DD5C-7E64-4928-8A32-A38F13D9C899",
+			"sortOrder": 374,
+			"createdAt": "2023-09-07 21:19:16",
+			"modifiedAt": "2023-09-07 21:19:16"
+		},
+		{
+			"fmId": "F89971CC-9B0D-4D45-95AD-E8A623C6B48A",
+			"partFmId": "87F36685-98D9-425A-9FA4-131A20CC0CBF",
+			"supplierFmId": "87080D45-2149-40C1-B037-03EFA4C3923C",
+			"sortOrder": 375,
+			"createdAt": "2023-09-07 21:19:16",
+			"modifiedAt": "2023-09-07 21:19:16"
+		},
+		{
+			"fmId": "3BF55259-E368-4A1A-A90E-995A9B392014",
+			"partFmId": "A943160D-59D6-4ACC-A53B-146070044ABC",
+			"supplierFmId": "B3A9DD5C-7E64-4928-8A32-A38F13D9C899",
+			"sortOrder": 376,
+			"createdAt": "2023-09-07 21:19:24",
+			"modifiedAt": "2023-09-07 21:19:24"
+		},
+		{
+			"fmId": "69CC3EE5-C2B5-4F8C-9876-1D96834281DD",
+			"partFmId": "73F08275-0654-4BB9-9566-F5E7AB68B069",
+			"supplierFmId": "B3A9DD5C-7E64-4928-8A32-A38F13D9C899",
+			"sortOrder": 378,
+			"createdAt": "2023-09-12 18:29:06",
+			"modifiedAt": "2023-09-12 18:29:06"
+		}
+	],
+	"appSettings": [
+		{
+			"fmId": "E8851A24-C38A-443E-8F4A-08040906F917",
+			"companyName": "株式会社データファーム",
+			"zip": "4190202",
+			"address": "静岡県富士市久沢",
+			"addressMore": "55",
+			"building": null,
+			"phone": "0545-32-7876",
+			"fax": "0545-67-8177",
+			"website": "https://datafarm.jp",
+			"email": "info@datafarm.jp",
+			"createdAt": "2023-08-27 10:42:32",
+			"modifiedAt": "2023-09-12 16:55:20"
+		}
+	]
+}

@@ -1,0 +1,137 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "仕入先一覧",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 640,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "仕入先一覧",
+					"left": 20,
+					"top": 14,
+					"width": 200,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"countLabel": {
+					"type": "input",
+					"dataSource": "Form.countText",
+					"dataSourceTypeHint": "text",
+					"left": 556,
+					"top": 14,
+					"width": 64,
+					"height": 26,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "right",
+					"stroke": "#FFFFFF"
+				},
+				"supplierList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 72,
+					"width": 600,
+					"height": 372,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedSupplier",
+					"events": [
+						"onDoubleClick"
+					],
+					"method": "ObjectMethods/supplierList.4dm",
+					"columns": [
+						{
+							"name": "colName",
+							"dataSource": "This.name",
+							"width": 220,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrName",
+								"text": "仕入先名"
+							}
+						},
+						{
+							"name": "colAddress",
+							"dataSource": "This.addressFull",
+							"width": 220,
+							"minWidth": 140,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrAddress",
+								"text": "住所"
+							}
+						},
+						{
+							"name": "colPhone",
+							"dataSource": "This.phone",
+							"width": 140,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPhone",
+								"text": "電話番号"
+							}
+						}
+					],
+					"dataSource": "Form.suppliers",
+					"listboxType": "collection"
+				},
+				"btnAdd": {
+					"type": "button",
+					"text": "仕入先を追加",
+					"left": 20,
+					"top": 460,
+					"width": 120,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAdd.4dm"
+				},
+				"btnMenu": {
+					"type": "button",
+					"text": "メニュー",
+					"left": 540,
+					"top": 460,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnMenu.4dm"
+				}
+			}
+		}
+	]
+}

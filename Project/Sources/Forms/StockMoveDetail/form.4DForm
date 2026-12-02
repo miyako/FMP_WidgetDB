@@ -1,0 +1,237 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "入出庫詳細",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 560,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"sectionTitle": {
+					"type": "text",
+					"text": "入出庫",
+					"left": 20,
+					"top": 70,
+					"width": 120,
+					"height": 24,
+					"fontSize": 16,
+					"fontWeight": "bold"
+				},
+				"lblPart": {
+					"type": "text",
+					"text": "部品",
+					"left": 20,
+					"top": 106,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"dropPart": {
+					"type": "dropdown",
+					"dataSource": "Form.partDrop",
+					"dataSourceTypeHint": "object",
+					"left": 120,
+					"top": 102,
+					"width": 280,
+					"height": 26
+				},
+				"lblType": {
+					"type": "text",
+					"text": "種類",
+					"left": 20,
+					"top": 140,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"dropType": {
+					"type": "dropdown",
+					"dataSource": "Form.typeDrop",
+					"dataSourceTypeHint": "object",
+					"left": 120,
+					"top": 136,
+					"width": 280,
+					"height": 26
+				},
+				"lblDate": {
+					"type": "text",
+					"text": "実行日",
+					"left": 20,
+					"top": 174,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inDate": {
+					"type": "input",
+					"dataSource": "Form.move.moveDate",
+					"dataSourceTypeHint": "date",
+					"left": 120,
+					"top": 170,
+					"width": 280,
+					"height": 26
+				},
+				"lblQtyAdded": {
+					"type": "text",
+					"text": "追加個数",
+					"left": 20,
+					"top": 208,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inQtyAdded": {
+					"type": "input",
+					"dataSource": "Form.move.qtyAdded",
+					"dataSourceTypeHint": "number",
+					"left": 120,
+					"top": 204,
+					"width": 280,
+					"height": 26,
+					"horizontalAlignment": "right"
+				},
+				"lblQtyUsed": {
+					"type": "text",
+					"text": "使用個数",
+					"left": 20,
+					"top": 242,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inQtyUsed": {
+					"type": "input",
+					"dataSource": "Form.move.qtyUsed",
+					"dataSourceTypeHint": "number",
+					"left": 120,
+					"top": 238,
+					"width": 280,
+					"height": 26,
+					"horizontalAlignment": "right"
+				},
+				"lblBalance": {
+					"type": "text",
+					"text": "個数残高",
+					"left": 20,
+					"top": 276,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inBalance": {
+					"type": "input",
+					"dataSource": "Form.balanceText",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 272,
+					"width": 280,
+					"height": 26,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"horizontalAlignment": "right",
+					"fill": "#ECF0F1"
+				},
+				"lblHandler": {
+					"type": "text",
+					"text": "担当者",
+					"left": 20,
+					"top": 310,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inHandler": {
+					"type": "input",
+					"dataSource": "Form.move.handler",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 306,
+					"width": 280,
+					"height": 26
+				},
+				"lblNotes": {
+					"type": "text",
+					"text": "備考",
+					"left": 20,
+					"top": 344,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inNotes": {
+					"type": "input",
+					"dataSource": "Form.move.notes",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 340,
+					"width": 420,
+					"height": 60,
+					"multiline": "yes",
+					"verticalAlign": "top"
+				},
+				"btnSave": {
+					"type": "button",
+					"text": "保存",
+					"left": 20,
+					"top": 420,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSave.4dm"
+				},
+				"btnDelete": {
+					"type": "button",
+					"text": "削除",
+					"left": 120,
+					"top": 420,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnDelete.4dm"
+				},
+				"btnMenu": {
+					"type": "button",
+					"text": "メニュー",
+					"left": 460,
+					"top": 420,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnMenu.4dm"
+				}
+			}
+		}
+	]
+}

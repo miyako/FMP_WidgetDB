@@ -1,0 +1,256 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "製品詳細",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"sectionTitle": {
+					"type": "text",
+					"text": "基本情報",
+					"left": 20,
+					"top": 70,
+					"width": 120,
+					"height": 24,
+					"fontSize": 16,
+					"fontWeight": "bold"
+				},
+				"lblName": {
+					"type": "text",
+					"text": "製品名",
+					"left": 20,
+					"top": 106,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inName": {
+					"type": "input",
+					"dataSource": "Form.product.name",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 102,
+					"width": 280,
+					"height": 26
+				},
+				"lblModel": {
+					"type": "text",
+					"text": "型番",
+					"left": 20,
+					"top": 140,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inModel": {
+					"type": "input",
+					"dataSource": "Form.product.model",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 136,
+					"width": 280,
+					"height": 26
+				},
+				"lblNotes": {
+					"type": "text",
+					"text": "備考",
+					"left": 20,
+					"top": 174,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inNotes": {
+					"type": "input",
+					"dataSource": "Form.product.notes",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 170,
+					"width": 280,
+					"height": 90,
+					"multiline": "yes",
+					"verticalAlign": "top"
+				},
+				"lblImage": {
+					"type": "text",
+					"text": "画像",
+					"left": 440,
+					"top": 106,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inImage": {
+					"type": "input",
+					"dataSource": "Form.product.image",
+					"dataSourceTypeHint": "picture",
+					"left": 540,
+					"top": 102,
+					"width": 160,
+					"height": 158,
+					"pictureFormat": "proportionalCenter"
+				},
+				"partsTitle": {
+					"type": "text",
+					"text": "構成部品",
+					"left": 20,
+					"top": 280,
+					"width": 120,
+					"height": 24,
+					"fontSize": 16,
+					"fontWeight": "bold"
+				},
+				"partList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 308,
+					"width": 680,
+					"height": 190,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedLink",
+					"events": [
+						"onDoubleClick"
+					],
+					"method": "ObjectMethods/partList.4dm",
+					"columns": [
+						{
+							"name": "colPartName",
+							"dataSource": "This.part.name",
+							"width": 220,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPartName",
+								"text": "部品名"
+							}
+						},
+						{
+							"name": "colPartModel",
+							"dataSource": "This.part.model",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPartModel",
+								"text": "型番"
+							}
+						},
+						{
+							"name": "colStock",
+							"dataSource": "This.part.stockQty",
+							"width": 110,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"horizontalAlignment": "right",
+							"header": {
+								"name": "hdrStock",
+								"text": "現在数量"
+							}
+						},
+						{
+							"name": "colMinStock",
+							"dataSource": "This.part.minStock",
+							"width": 110,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"horizontalAlignment": "right",
+							"header": {
+								"name": "hdrMinStock",
+								"text": "最低在庫数"
+							}
+						}
+					],
+					"dataSource": "Form.links",
+					"listboxType": "collection"
+				},
+				"btnSave": {
+					"type": "button",
+					"text": "保存",
+					"left": 20,
+					"top": 514,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSave.4dm"
+				},
+				"btnAddPart": {
+					"type": "button",
+					"text": "部品を追加",
+					"left": 120,
+					"top": 514,
+					"width": 110,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAddPart.4dm"
+				},
+				"btnRemovePart": {
+					"type": "button",
+					"text": "関連付けを削除",
+					"left": 240,
+					"top": 514,
+					"width": 130,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnRemovePart.4dm"
+				},
+				"btnDelete": {
+					"type": "button",
+					"text": "削除",
+					"left": 380,
+					"top": 514,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnDelete.4dm"
+				},
+				"btnMenu": {
+					"type": "button",
+					"text": "メニュー",
+					"left": 620,
+					"top": 514,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnMenu.4dm"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,367 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "仕入先詳細",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"sectionTitle": {
+					"type": "text",
+					"text": "基本情報",
+					"left": 20,
+					"top": 70,
+					"width": 120,
+					"height": 24,
+					"fontSize": 16,
+					"fontWeight": "bold"
+				},
+				"lblName": {
+					"type": "text",
+					"text": "仕入先名",
+					"left": 20,
+					"top": 106,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inName": {
+					"type": "input",
+					"dataSource": "Form.supplier.name",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 102,
+					"width": 280,
+					"height": 26
+				},
+				"lblZip": {
+					"type": "text",
+					"text": "郵便番号",
+					"left": 20,
+					"top": 140,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inZip": {
+					"type": "input",
+					"dataSource": "Form.supplier.zip",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 136,
+					"width": 120,
+					"height": 26
+				},
+				"lblPhone": {
+					"type": "text",
+					"text": "電話番号",
+					"left": 280,
+					"top": 140,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inPhone": {
+					"type": "input",
+					"dataSource": "Form.supplier.phone",
+					"dataSourceTypeHint": "text",
+					"left": 380,
+					"top": 136,
+					"width": 180,
+					"height": 26
+				},
+				"lblAddress": {
+					"type": "text",
+					"text": "住所",
+					"left": 20,
+					"top": 174,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inAddress": {
+					"type": "input",
+					"dataSource": "Form.supplier.address",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 170,
+					"width": 280,
+					"height": 26
+				},
+				"lblAddressMore": {
+					"type": "text",
+					"text": "番地以降",
+					"left": 20,
+					"top": 208,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inAddressMore": {
+					"type": "input",
+					"dataSource": "Form.supplier.addressMore",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 204,
+					"width": 280,
+					"height": 26
+				},
+				"lblBuilding": {
+					"type": "text",
+					"text": "建物",
+					"left": 20,
+					"top": 242,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inBuilding": {
+					"type": "input",
+					"dataSource": "Form.supplier.building",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 238,
+					"width": 280,
+					"height": 26
+				},
+				"lblAddressFull": {
+					"type": "text",
+					"text": "住所（連結）",
+					"left": 20,
+					"top": 276,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inAddressFull": {
+					"type": "input",
+					"dataSource": "Form.addressFullText",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 272,
+					"width": 440,
+					"height": 26,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fill": "#ECF0F1"
+				},
+				"lblFax": {
+					"type": "text",
+					"text": "ファックス番号",
+					"left": 20,
+					"top": 310,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inFax": {
+					"type": "input",
+					"dataSource": "Form.supplier.fax",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 306,
+					"width": 180,
+					"height": 26
+				},
+				"lblMobile": {
+					"type": "text",
+					"text": "携帯電話",
+					"left": 340,
+					"top": 310,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inMobile": {
+					"type": "input",
+					"dataSource": "Form.supplier.mobile",
+					"dataSourceTypeHint": "text",
+					"left": 440,
+					"top": 306,
+					"width": 180,
+					"height": 26
+				},
+				"lblEmail": {
+					"type": "text",
+					"text": "メールアドレス",
+					"left": 20,
+					"top": 344,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inEmail": {
+					"type": "input",
+					"dataSource": "Form.supplier.email",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 340,
+					"width": 280,
+					"height": 26
+				},
+				"lblContact": {
+					"type": "text",
+					"text": "担当者",
+					"left": 440,
+					"top": 344,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inContact": {
+					"type": "input",
+					"dataSource": "Form.supplier.contact",
+					"dataSourceTypeHint": "text",
+					"left": 540,
+					"top": 340,
+					"width": 160,
+					"height": 26
+				},
+				"lblNotes": {
+					"type": "text",
+					"text": "備考",
+					"left": 20,
+					"top": 378,
+					"width": 90,
+					"height": 22,
+					"textAlign": "right"
+				},
+				"inNotes": {
+					"type": "input",
+					"dataSource": "Form.supplier.notes",
+					"dataSourceTypeHint": "text",
+					"left": 120,
+					"top": 374,
+					"width": 580,
+					"height": 60,
+					"multiline": "yes",
+					"verticalAlign": "top"
+				},
+				"partsTitle": {
+					"type": "text",
+					"text": "取扱部品",
+					"left": 20,
+					"top": 450,
+					"width": 120,
+					"height": 24,
+					"fontSize": 16,
+					"fontWeight": "bold"
+				},
+				"partList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 478,
+					"width": 680,
+					"height": 130,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedLink",
+					"events": [
+						"onDoubleClick"
+					],
+					"method": "ObjectMethods/partList.4dm",
+					"columns": [
+						{
+							"name": "colPartName",
+							"dataSource": "This.part.name",
+							"width": 220,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPartName",
+								"text": "部品名"
+							}
+						},
+						{
+							"name": "colPartModel",
+							"dataSource": "This.part.model",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPartModel",
+								"text": "型番"
+							}
+						},
+						{
+							"name": "colStock",
+							"dataSource": "This.part.stockQty",
+							"width": 110,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"horizontalAlignment": "right",
+							"header": {
+								"name": "hdrStock",
+								"text": "現在数量"
+							}
+						}
+					],
+					"dataSource": "Form.links",
+					"listboxType": "collection"
+				},
+				"btnSave": {
+					"type": "button",
+					"text": "保存",
+					"left": 20,
+					"top": 622,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSave.4dm"
+				},
+				"btnDelete": {
+					"type": "button",
+					"text": "削除",
+					"left": 120,
+					"top": 622,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnDelete.4dm"
+				},
+				"btnMenu": {
+					"type": "button",
+					"text": "メニュー",
+					"left": 620,
+					"top": 622,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnMenu.4dm"
+				}
+			}
+		}
+	]
+}

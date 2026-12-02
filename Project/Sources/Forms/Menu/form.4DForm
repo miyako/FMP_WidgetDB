@@ -1,0 +1,152 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "部品管理",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 480,
+					"height": 620,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"titleLabel": {
+					"type": "text",
+					"text": "部品管理",
+					"left": 0,
+					"top": 80,
+					"width": 480,
+					"height": 48,
+					"textAlign": "center",
+					"fontSize": 28,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"subtitleLabel": {
+					"type": "text",
+					"text": "部品・製品・入出庫を一元管理します",
+					"left": 0,
+					"top": 132,
+					"width": 480,
+					"height": 24,
+					"textAlign": "center",
+					"fontSize": 14,
+					"stroke": "#B0BEC5"
+				},
+				"btnParts": {
+					"type": "button",
+					"text": "部品一覧",
+					"left": 100,
+					"top": 200,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnParts.4dm"
+				},
+				"btnProducts": {
+					"type": "button",
+					"text": "製品一覧",
+					"left": 100,
+					"top": 252,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnProducts.4dm"
+				},
+				"btnStockMoves": {
+					"type": "button",
+					"text": "入出庫一覧",
+					"left": 100,
+					"top": 304,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnStockMoves.4dm"
+				},
+				"btnSuppliers": {
+					"type": "button",
+					"text": "仕入先一覧",
+					"left": 100,
+					"top": 356,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSuppliers.4dm"
+				},
+				"btnSettings": {
+					"type": "button",
+					"text": "設定",
+					"left": 100,
+					"top": 408,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSettings.4dm"
+				},
+				"btnAbout": {
+					"type": "button",
+					"text": "About",
+					"left": 100,
+					"top": 460,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAbout.4dm"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": "閉じる",
+					"left": 392,
+					"top": 16,
+					"width": 72,
+					"height": 28,
+					"action": "cancel"
+				},
+				"versionLabel": {
+					"type": "text",
+					"text": "4D port of Claris sample app 0124 (FileMaker 部品管理)",
+					"left": 0,
+					"top": 584,
+					"width": 480,
+					"height": 20,
+					"textAlign": "center",
+					"fontSize": 11,
+					"stroke": "#90A4AE"
+				}
+			}
+		}
+	]
+}
