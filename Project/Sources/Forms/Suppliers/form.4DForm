@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"events": [
 		"onLoad"
@@ -27,10 +27,11 @@
 					"type": "rectangle",
 					"left": 0,
 					"top": 0,
-					"width": 640,
+					"width": 660,
 					"height": 56,
 					"fill": "#2C3E50",
-					"stroke": "#2C3E50"
+					"stroke": "#2C3E50",
+					"sizingX": "grow"
 				},
 				"headerTitle": {
 					"type": "text",
@@ -55,7 +56,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"stroke": "#FFFFFF"
+					"stroke": "#FFFFFF",
+					"multiline": "no",
+					"fill": "transparent"
 				},
 				"supplierList": {
 					"type": "listbox",
@@ -117,7 +120,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnAdd.4dm"
+					"method": "ObjectMethods/btnAdd.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnMenu": {
 					"type": "button",
@@ -129,7 +133,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnMenu.4dm"
+					"method": "ObjectMethods/btnMenu.4dm",
+					"stroke": "#1A1A1A"
 				}
 			}
 		}

@@ -64,7 +64,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnParts.4dm"
+					"method": "ObjectMethods/btnParts.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnProducts": {
 					"type": "button",
@@ -76,7 +77,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnProducts.4dm"
+					"method": "ObjectMethods/btnProducts.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnStockMoves": {
 					"type": "button",
@@ -88,7 +90,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnStockMoves.4dm"
+					"method": "ObjectMethods/btnStockMoves.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnSuppliers": {
 					"type": "button",
@@ -100,7 +103,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnSuppliers.4dm"
+					"method": "ObjectMethods/btnSuppliers.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnSettings": {
 					"type": "button",
@@ -112,7 +116,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnSettings.4dm"
+					"method": "ObjectMethods/btnSettings.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnAbout": {
 					"type": "button",
@@ -124,7 +129,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnAbout.4dm"
+					"method": "ObjectMethods/btnAbout.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnClose": {
 					"type": "button",
@@ -133,7 +139,8 @@
 					"top": 16,
 					"width": 72,
 					"height": 28,
-					"action": "cancel"
+					"action": "cancel",
+					"stroke": "#1A1A1A"
 				},
 				"versionLabel": {
 					"type": "text",

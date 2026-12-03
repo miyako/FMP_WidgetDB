@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"events": [
 		"onLoad"
@@ -27,10 +27,11 @@
 					"type": "rectangle",
 					"left": 0,
 					"top": 0,
-					"width": 720,
+					"width": 740,
 					"height": 56,
 					"fill": "#2C3E50",
-					"stroke": "#2C3E50"
+					"stroke": "#2C3E50",
+					"sizingX": "grow"
 				},
 				"sectionTitle": {
 					"type": "text",
@@ -58,7 +59,8 @@
 					"left": 120,
 					"top": 102,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblZip": {
 					"type": "text",
@@ -76,7 +78,8 @@
 					"left": 120,
 					"top": 136,
 					"width": 120,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblPhone": {
 					"type": "text",
@@ -94,7 +97,8 @@
 					"left": 380,
 					"top": 136,
 					"width": 180,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblAddress": {
 					"type": "text",
@@ -112,7 +116,8 @@
 					"left": 120,
 					"top": 170,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblAddressMore": {
 					"type": "text",
@@ -130,7 +135,8 @@
 					"left": 120,
 					"top": 204,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblBuilding": {
 					"type": "text",
@@ -148,7 +154,8 @@
 					"left": 120,
 					"top": 238,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblAddressFull": {
 					"type": "text",
@@ -170,7 +177,9 @@
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"fill": "#ECF0F1"
+					"fill": "#ECF0F1",
+					"multiline": "no",
+					"stroke": "#1A1A1A"
 				},
 				"lblFax": {
 					"type": "text",
@@ -188,7 +197,8 @@
 					"left": 120,
 					"top": 306,
 					"width": 180,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblMobile": {
 					"type": "text",
@@ -206,7 +216,8 @@
 					"left": 440,
 					"top": 306,
 					"width": 180,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblEmail": {
 					"type": "text",
@@ -224,7 +235,8 @@
 					"left": 120,
 					"top": 340,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblContact": {
 					"type": "text",
@@ -242,7 +254,8 @@
 					"left": 540,
 					"top": 340,
 					"width": 160,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblNotes": {
 					"type": "text",
@@ -335,7 +348,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnSave.4dm"
+					"method": "ObjectMethods/btnSave.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnDelete": {
 					"type": "button",
@@ -347,7 +361,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnDelete.4dm"
+					"method": "ObjectMethods/btnDelete.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnMenu": {
 					"type": "button",
@@ -359,7 +374,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnMenu.4dm"
+					"method": "ObjectMethods/btnMenu.4dm",
+					"stroke": "#1A1A1A"
 				}
 			}
 		}

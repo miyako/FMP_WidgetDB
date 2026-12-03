@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"events": [
 		"onLoad"
@@ -27,10 +27,11 @@
 					"type": "rectangle",
 					"left": 0,
 					"top": 0,
-					"width": 720,
+					"width": 740,
 					"height": 56,
 					"fill": "#2C3E50",
-					"stroke": "#2C3E50"
+					"stroke": "#2C3E50",
+					"sizingX": "grow"
 				},
 				"sectionTitle": {
 					"type": "text",
@@ -58,7 +59,8 @@
 					"left": 120,
 					"top": 102,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblModel": {
 					"type": "text",
@@ -76,7 +78,8 @@
 					"left": 120,
 					"top": 136,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblNotes": {
 					"type": "text",
@@ -200,7 +203,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnSave.4dm"
+					"method": "ObjectMethods/btnSave.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnAddPart": {
 					"type": "button",
@@ -212,7 +216,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnAddPart.4dm"
+					"method": "ObjectMethods/btnAddPart.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnRemovePart": {
 					"type": "button",
@@ -224,7 +229,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnRemovePart.4dm"
+					"method": "ObjectMethods/btnRemovePart.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnDelete": {
 					"type": "button",
@@ -236,7 +242,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnDelete.4dm"
+					"method": "ObjectMethods/btnDelete.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnMenu": {
 					"type": "button",
@@ -248,7 +255,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnMenu.4dm"
+					"method": "ObjectMethods/btnMenu.4dm",
+					"stroke": "#1A1A1A"
 				}
 			}
 		}

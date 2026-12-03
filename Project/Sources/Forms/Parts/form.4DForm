@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"events": [
 		"onLoad"
@@ -27,10 +27,11 @@
 					"type": "rectangle",
 					"left": 0,
 					"top": 0,
-					"width": 760,
+					"width": 780,
 					"height": 56,
 					"fill": "#2C3E50",
-					"stroke": "#2C3E50"
+					"stroke": "#2C3E50",
+					"sizingX": "grow"
 				},
 				"headerTitle": {
 					"type": "text",
@@ -55,7 +56,8 @@
 					"events": [
 						"onDataChange"
 					],
-					"method": "ObjectMethods/searchInput.4dm"
+					"method": "ObjectMethods/searchInput.4dm",
+					"multiline": "no"
 				},
 				"countLabel": {
 					"type": "input",
@@ -69,7 +71,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"stroke": "#FFFFFF"
+					"stroke": "#FFFFFF",
+					"multiline": "no",
+					"fill": "transparent"
 				},
 				"partList": {
 					"type": "listbox",
@@ -177,7 +181,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnAdd.4dm"
+					"method": "ObjectMethods/btnAdd.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnSearch": {
 					"type": "button",
@@ -189,7 +194,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnSearch.4dm"
+					"method": "ObjectMethods/btnSearch.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnShowAll": {
 					"type": "button",
@@ -201,7 +207,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnShowAll.4dm"
+					"method": "ObjectMethods/btnShowAll.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnLowStock": {
 					"type": "button",
@@ -213,7 +220,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnLowStock.4dm"
+					"method": "ObjectMethods/btnLowStock.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnMenu": {
 					"type": "button",
@@ -225,7 +233,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnMenu.4dm"
+					"method": "ObjectMethods/btnMenu.4dm",
+					"stroke": "#1A1A1A"
 				}
 			}
 		}

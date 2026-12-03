@@ -7,6 +7,12 @@ var $title : Text
 var $window; $left; $top; $right; $bottom : Integer
 
 If (Count parameters=0)
+	// Seed before the hop: CALL WORKER to process 1 from process 1 is a
+	// self-queue that never runs while the process is busy — and in tool4d
+	// (or any context where process 1 does not idle back into its queue)
+	// the queued task is lost, which would leave an empty database.
+	// SeedData is silent and skips itself when the database already has data.
+	SeedData(True)
 	// always hop to the application process first
 	CALL WORKER(1; Current method name; {})
 	return 

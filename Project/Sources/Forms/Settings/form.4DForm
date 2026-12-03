@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"events": [
 		"onLoad"
@@ -27,10 +27,11 @@
 					"type": "rectangle",
 					"left": 0,
 					"top": 0,
-					"width": 560,
+					"width": 580,
 					"height": 56,
 					"fill": "#2C3E50",
-					"stroke": "#2C3E50"
+					"stroke": "#2C3E50",
+					"sizingX": "grow"
 				},
 				"sectionTitle": {
 					"type": "text",
@@ -58,7 +59,8 @@
 					"left": 120,
 					"top": 102,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblZip": {
 					"type": "text",
@@ -76,7 +78,8 @@
 					"left": 120,
 					"top": 136,
 					"width": 120,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblAddress": {
 					"type": "text",
@@ -94,7 +97,8 @@
 					"left": 120,
 					"top": 170,
 					"width": 420,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblAddressMore": {
 					"type": "text",
@@ -112,7 +116,8 @@
 					"left": 120,
 					"top": 204,
 					"width": 420,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblBuilding": {
 					"type": "text",
@@ -130,7 +135,8 @@
 					"left": 120,
 					"top": 238,
 					"width": 420,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblPhone": {
 					"type": "text",
@@ -148,7 +154,8 @@
 					"left": 120,
 					"top": 272,
 					"width": 180,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblFax": {
 					"type": "text",
@@ -166,7 +173,8 @@
 					"left": 120,
 					"top": 306,
 					"width": 180,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblWebsite": {
 					"type": "text",
@@ -184,7 +192,8 @@
 					"left": 120,
 					"top": 340,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"lblEmail": {
 					"type": "text",
@@ -202,7 +211,8 @@
 					"left": 120,
 					"top": 374,
 					"width": 280,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"btnSave": {
 					"type": "button",
@@ -214,7 +224,8 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/btnSave.4dm"
+					"method": "ObjectMethods/btnSave.4dm",
+					"stroke": "#1A1A1A"
 				},
 				"btnClose": {
 					"type": "button",
@@ -223,7 +234,8 @@
 					"top": 420,
 					"width": 80,
 					"height": 32,
-					"action": "cancel"
+					"action": "cancel",
+					"stroke": "#1A1A1A"
 				}
 			}
 		}

@@ -45,6 +45,48 @@ Skillset: miyako/skills (dist), mounted as `.agents`.
    `dump_on_err.4dm` passed. Workaround: do not clear the error handler in
    the test method (the process quits right after anyway).
 
+## Follow-up round — dark mode, polish and seeding
+
+6. **Buttons: the caption adapts to the color scheme, the face does not.**
+   With no `stroke` in the form JSON, a macOS regular button renders a
+   white face in *both* schemes while the caption follows the scheme —
+   white-on-white in dark mode. `fill` cannot fix the face (only
+   `style:custom` + `borderFillColor` can), so the robust fix is an
+   explicit `stroke` on every button: `"stroke": "#1A1A1A"` is readable on
+   the white face in light *and* dark mode. The same applies to read-only
+   inputs pinned to a light fill (`#ECF0F1`): give them an explicit dark
+   `stroke` or their caption turns white in dark mode.
+7. **The form margin strip is unpainted, not white.** `FORM SCREENSHOT`
+   returns RGBA; the area right of the rightmost object (the form's
+   `rightMargin`) has alpha 0 — in a real window it shows the window
+   background, which is why the banner "has a right margin". Widening the
+   banner by the margin only moves the gap (the margin strip is always
+   outside the rightmost object). The fix is `rightMargin: 0` on banner
+   forms so the window hugs the banner; the banner overhangs the list box
+   by the old margin instead.
+8. **Non-enterable inputs have no default fill — they patch black in dark
+   mode.** Inputs over the banner need `"fill": "transparent"` to let the
+   banner show through (verified by pixel check: the input area renders
+   exactly `#2C3E50` in the dark capture).
+9. **`CALL WORKER(1; …)` from process 1 never runs the queued task in
+   tool4d.** GUI 4D processes the self-queued task once `On Startup`
+   returns and process 1 idles (verified: seeding ran), but tool4d never
+   does — a fresh data file stayed empty. Fix: run `SeedData(True)`
+   *before* the hop in `Start` (it is silent and self-skipping), so
+   seeding no longer depends on the hop executing.
+10. **Agent-launched 4D does not follow a System Events dark-mode toggle.**
+    Toggling `appearance preferences` (and confirming
+    `AppleInterfaceStyle=Dark`) still produced byte-identical light
+    captures. The reliable lever is 4D's own
+    `SET APPLICATION COLOR SCHEME("dark")` — added as the
+    `dialog_screenshot_scheme` CLI endpoint
+    (`--user-param "Form:Page:lang:factory:scheme:/path.png"`), which
+    renders the real dark theme regardless of the launch context.
+11. **A short `--user-param` silently quits 4D.** The screenshot endpoints
+    `QUIT 4D` when the parameter has fewer segments than expected —
+    `Form:1::path` (4 segments, factory forgotten) exits in ~3 s with no
+    output at all. Count the colons.
+
 ## Source-file limitations (accepted)
 
 - Layouts, scripts and value lists are compressed inside the .fmp12 and not

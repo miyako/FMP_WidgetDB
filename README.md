@@ -15,6 +15,12 @@ Open `Project/FMP_WidgetDB.4DProject` with 4D 21.2 (or run
 database is seeded from `Resources/sampleData.json`, which was generated
 from the original `部品管理.fmp12` with `fmp2sqlite` — all records,
 including rows whose related record was already deleted in the source.
+Seeding runs whenever the database is empty, before the startup window
+opens, so it also works under `tool4d` (where the `CALL WORKER` hop to the
+application process never executes).
+
+The UI follows the macOS color scheme (light and dark); buttons and
+banner overlays carry explicit colors so they stay readable in both.
 
 ## Structure
 

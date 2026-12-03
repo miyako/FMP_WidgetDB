@@ -61,7 +61,8 @@
 					"top": 250,
 					"width": 80,
 					"height": 32,
-					"action": "cancel"
+					"action": "cancel",
+					"stroke": "#1A1A1A"
 				}
 			}
 		}

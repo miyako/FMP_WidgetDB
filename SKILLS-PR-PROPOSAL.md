@@ -48,6 +48,53 @@ Computed Attributes".*
 - `CONFIRM` is a procedure setting `OK`; destructive-button order — already
   in `4dlang/references/pitfalls.md`; the port's delete buttons follow it.
 
+## 4. `4dstartup` → `SKILL.md` — seed (or any side effect) before the hop
+
+`CALL WORKER(1; Current method name; {})` from process 1 is a self-queue.
+GUI 4D does run the queued task once `On Startup` returns and process 1
+idles, but **tool4d never does** — a startup method that only queues and
+returns leaves the task unexecuted forever. Anything that must happen at
+startup regardless of the hop (seeding an empty database) belongs *before*
+the `CALL WORKER`, guarded so it is idempotent
+(`If (ds.Parts.all().length=0) …`). Measured on 21.2 LTS 100695: fresh
+data file + tool4d → 0 records with the hop-only pattern, seeded records
+with the seed-before-hop pattern; GUI 4D seeded in both.
+
+*Short paragraph appended to the "`--startup-method` runs in process 1"
+section, which already documents the starvation symptom.*
+
+## 5. `4dcss` → `references/dark-mode.md` — button captions adapt, faces do not
+
+On macOS a regular button with no `stroke` renders a **white face in both
+schemes** while its caption follows the color scheme — white-on-white in
+dark mode. `fill` cannot recolor the face (only `style:custom` +
+`borderFillColor`), so the practical rule is: give every button an explicit
+scheme-independent `stroke` (e.g. `#1A1A1A`) unless the face is also
+pinned. Same for inputs pinned to a light `fill` (`#ECF0F1`): without an
+explicit `stroke` their caption turns white in dark mode. And inputs with
+no `fill` at all patch **black** in dark mode — decorative overlays over a
+colored banner need `"fill": "transparent"`.
+
+*New subsection "Controls without explicit colours" next to the
+`prefers-color-scheme` section.*
+
+## 6. `4dcli` → `SKILL.md` — capture-chain gotchas
+
+- The screenshot endpoints `QUIT 4D` silently when `--user-param` has
+  fewer `:`-separated segments than the endpoint parses — a 4-segment
+  `Form:Page:lang:path` (factory forgotten) exits in ~3 s with no output.
+  Always pass the full `Form:Page:lang:factory:path`, empty segments
+  included.
+- `FORM SCREENSHOT` output is **RGBA**: the form margin strip outside the
+  rightmost object has alpha 0 (shows the window background at runtime).
+  Pixel checks must use the alpha channel, or they misread the margin as
+  black.
+- New endpoint shipped in this port: `dialog_screenshot_scheme` — same
+  chain plus a `SET APPLICATION COLOR SCHEME(scheme)` segment, because
+  processes launched from agents/CI do not reliably follow a System Events
+  dark-mode toggle (byte-identical captures despite
+  `AppleInterfaceStyle=Dark`); the 4D-level scheme switch always renders.
+
 ## Not proposed (project-specific, documented in FINDINGS.md instead)
 
 - The orphan-FK handling (`*FmRef` verbatim token columns) — a porting
