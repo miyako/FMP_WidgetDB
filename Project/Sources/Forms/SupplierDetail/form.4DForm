@@ -253,7 +253,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 540,
 					"top": 340,
-					"width": 160,
+					"width": 180,
 					"height": 26,
 					"multiline": "no"
 				},
@@ -272,7 +272,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 120,
 					"top": 374,
-					"width": 580,
+					"width": 600,
 					"height": 60,
 					"multiline": "yes",
 					"verticalAlign": "top"
@@ -291,7 +291,7 @@
 					"type": "listbox",
 					"left": 20,
 					"top": 478,
-					"width": 680,
+					"width": 700,
 					"height": 130,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedLink",
@@ -369,7 +369,7 @@
 					"text": "メニュー",
 					"left": 620,
 					"top": 622,
-					"width": 80,
+					"width": 100,
 					"height": 32,
 					"events": [
 						"onClick"

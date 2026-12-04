@@ -197,7 +197,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 120,
 					"top": 340,
-					"width": 420,
+					"width": 440,
 					"height": 60,
 					"multiline": "yes",
 					"verticalAlign": "top"
@@ -233,7 +233,7 @@
 					"text": "メニュー",
 					"left": 460,
 					"top": 420,
-					"width": 80,
+					"width": 100,
 					"height": 32,
 					"events": [
 						"onClick"

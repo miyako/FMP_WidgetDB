@@ -116,7 +116,7 @@
 					"dataSourceTypeHint": "picture",
 					"left": 540,
 					"top": 102,
-					"width": 160,
+					"width": 180,
 					"height": 158,
 					"pictureFormat": "proportionalCenter"
 				},
@@ -134,7 +134,7 @@
 					"type": "listbox",
 					"left": 20,
 					"top": 308,
-					"width": 680,
+					"width": 700,
 					"height": 190,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedLink",
@@ -250,7 +250,7 @@
 					"text": "メニュー",
 					"left": 620,
 					"top": 514,
-					"width": 80,
+					"width": 100,
 					"height": 32,
 					"events": [
 						"onClick"

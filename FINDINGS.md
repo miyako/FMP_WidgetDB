@@ -87,13 +87,45 @@ Skillset: miyako/skills (dist), mounted as `.agents`.
     `Form:1::path` (4 segments, factory forgotten) exits in ~3 s with no
     output at all. Count the colons.
 
+## Second follow-up round — list boxes, photos
+
+12. **`PICTURE FROM FILE` does not exist on 21.2 LTS.** The parser
+    resolves it as a call to a *project method* (`[-10508] Project method
+    not found`, the same failure shape as `DateTime(...)`), and
+    check-syntax reports a bare `Syntax error`. Use the statement form
+    `READ PICTURE FILE(path; $pic)` — validated and working. An unassigned
+    `Picture` variable reads as a picture (not Null), so a "did it load?"
+    probe must check the command's error, not `Value type`.
+13. **List box geometry: the vertical scroll bar reserve.** With the
+    banner dictating the form width, the content below it must end at
+    banner width − 20 (the left margin), or the right side shows a double
+    margin. Column widths must additionally respect the ≈ 15 px vertical
+    scroll bar: `Parts`/`StockMoves` had column sums of 710 px in a
+    720 px list box — a permanent horizontal scroll bar. Widening the
+    list box to 740 px fixed both the symmetry and the scroll.
+14. **`rowHeight` is a string with a unit** (`"64px"`); a bare JSON number
+    fails the schema. The photo list box got `rowHeight: "64px"`,
+    `verticalAlign: "middle"` (the default aligns text to the row bottom,
+    which looks broken in tall rows), and the photo column got an explicit
+    `pictureFormat: "proportionalCenter"` — the same scale-to-fit the
+    detail form's photo input already used.
+15. **Sample photos**: fmptools does not export container data, so the
+    port seeded empty pictures. Generated placeholder PNGs now live in
+    `Resources/samplePhotos/<fmId>.png` and `LoadSamplePhotos` backfills
+    any part whose photo is empty on every start (fresh seeds and existing
+    databases alike). Empty-picture detection: a never-set picture field
+    reads as `Null` through ORDA — check with
+    `Value type(New object("v"; $e.photo).v)#Is null`.
+
 ## Source-file limitations (accepted)
 
 - Layouts, scripts and value lists are compressed inside the .fmp12 and not
   recoverable without FileMaker Pro. The UI was rebuilt from the two official
   product screenshots (OCR'd) plus field/calculation names from the dump.
 - Container data (画像 / 写真 / ロゴ) is not exported by fmptools; the
-  picture fields exist and display, but seed empty.
+  picture fields existed and displayed empty until the second follow-up
+  round added generated placeholder photos (`Resources/samplePhotos/`,
+  backfilled by `LoadSamplePhotos`).
 - The 分類 (category) value list lives in the .fmp12; the port feeds the
   dropdown from the distinct values present in the data instead.
 

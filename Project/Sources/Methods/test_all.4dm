@@ -43,6 +43,23 @@ Else
 	LOG EVENT(Into system standard outputs; "FAIL part ネジ not found")
 End if
 
+// --- sample photos (container data is not in the fmp12 dump; generated
+// placeholders keyed by fmId are backfilled by LoadSamplePhotos)
+var $pe : Object
+var $withPhoto : Integer
+For each ($pe; ds.Parts.all())
+	If (Value type(New object("v"; $pe.photo).v)#Is null)
+		$withPhoto+=1
+	End if
+End for each
+If ($withPhoto=5)
+	$pass+=1
+	LOG EVENT(Into system standard outputs; "PASS sample photos "+String($withPhoto)+"/5")
+Else
+	$fail+=1
+	LOG EVENT(Into system standard outputs; "FAIL sample photos "+String($withPhoto)+"/5")
+End if
+
 // --- relation traversal 1toN + computed attributes (FileMaker calculations)
 If ($p#Null)
 	If ($p.stockMoves.length>0)

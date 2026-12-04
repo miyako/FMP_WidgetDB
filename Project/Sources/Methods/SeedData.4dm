@@ -6,12 +6,17 @@
 // record was already deleted in the source (orphan foreign keys, 7 rows in the
 // dump) keep the verbatim token in a *FmRef column and get a 0 foreign key,
 // which leaves the ORDA relation Null at runtime — the same blank related
-// field FileMaker shows. Runs only when the database is empty.
+// field FileMaker shows. Seeds only when the database is empty.
 
 #DECLARE($silent : Boolean)
 
 var $data : Object
 var $file : 4D.File
+
+// container data is not exported by fmptools; fill photos from the
+// generated placeholders (also backfills databases seeded before this
+// existed, so it runs before the empty-database guard below)
+LoadSamplePhotos($silent)
 
 If (ds.Parts.all().length>0)
 	If (Not($silent))

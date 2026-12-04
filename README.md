@@ -21,6 +21,10 @@ application process never executes).
 
 The UI follows the macOS color scheme (light and dark); buttons and
 banner overlays carry explicit colors so they stay readable in both.
+The original FileMaker container pictures are not recoverable from the
+`.fmp12`, so `Resources/samplePhotos/` ships generated placeholder images
+(one per part, keyed by the original FileMaker UUID) that are loaded into
+empty `Parts.photo` fields on start.
 
 ## Structure
 

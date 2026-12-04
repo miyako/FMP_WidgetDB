@@ -37,6 +37,28 @@ Variant through a local variable, and return the type's empty value
 *Bullet added after "Make getters Null-safe" in "Entity Classes and
 Computed Attributes".*
 
+## 7. `4dlang` → `references/pitfalls.md` — `PICTURE FROM FILE` does not exist on 21.2
+
+The pitfalls table row that contrasts `READ PICTURE FILE` (statement) with
+`PICTURE FROM FILE` (function) is wrong for 21.2 LTS: the parser resolves
+`PICTURE FROM FILE($path)` as a call to a **project method**
+(`[-10508] Project method not found`, the same failure shape as the
+`DateTime(...)` row), and check-syntax reports a bare `Syntax error`
+(measured on 100695, runtime + LSP). `READ PICTURE FILE` is the only
+working form. Related trap when probing: an unassigned `Picture` variable
+reads as a picture, not Null, so `Value type(...)#Is null` reports success
+even after the failed load — check the error, or use `PICTURE PROPERTIES`.
+
+*Row corrected; note added that the LSP does flag the bad form as a syntax
+error, so check-syntax catches it before runtime.*
+
+## 8. `4dform` → `references/objects/listbox.md` — (already covered, confirmed)
+
+The "minWidths plus the ≈ 15 px scroll bar must fit" rule is already
+documented; this port hit the *width* variant (column `width`s 710 px in a
+720 px list box → permanent horizontal scroll bar). No edit proposed —
+the existing row covers it once `width` is read as including `minWidth`.
+
 ## Already covered (no edit needed)
 
 - `ds.Table.first()` does not exist on a dataclass — `4dorda/SKILL.md`

@@ -96,7 +96,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 120,
 					"top": 170,
-					"width": 420,
+					"width": 440,
 					"height": 26,
 					"multiline": "no"
 				},
@@ -115,7 +115,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 120,
 					"top": 204,
-					"width": 420,
+					"width": 440,
 					"height": 26,
 					"multiline": "no"
 				},
@@ -134,7 +134,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 120,
 					"top": 238,
-					"width": 420,
+					"width": 440,
 					"height": 26,
 					"multiline": "no"
 				},
@@ -232,7 +232,7 @@
 					"text": "閉じる",
 					"left": 460,
 					"top": 420,
-					"width": 80,
+					"width": 100,
 					"height": 32,
 					"action": "cancel",
 					"stroke": "#1A1A1A"

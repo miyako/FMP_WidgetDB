@@ -65,7 +65,7 @@
 					"dataSourceTypeHint": "text",
 					"left": 676,
 					"top": 14,
-					"width": 64,
+					"width": 84,
 					"height": 26,
 					"enterable": false,
 					"borderStyle": "none",
@@ -79,8 +79,8 @@
 					"type": "listbox",
 					"left": 20,
 					"top": 72,
-					"width": 720,
-					"height": 372,
+					"width": 740,
+					"height": 420,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedPart",
 					"events": [
@@ -97,7 +97,8 @@
 							"header": {
 								"name": "hdrPhoto",
 								"text": "写真"
-							}
+							},
+							"pictureFormat": "proportionalCenter"
 						},
 						{
 							"name": "colName",
@@ -169,13 +170,15 @@
 						}
 					],
 					"dataSource": "Form.parts",
-					"listboxType": "collection"
+					"listboxType": "collection",
+					"rowHeight": "64px",
+					"verticalAlign": "middle"
 				},
 				"btnAdd": {
 					"type": "button",
 					"text": "部品を追加",
 					"left": 20,
-					"top": 460,
+					"top": 508,
 					"width": 110,
 					"height": 32,
 					"events": [
@@ -188,7 +191,7 @@
 					"type": "button",
 					"text": "部品検索",
 					"left": 140,
-					"top": 460,
+					"top": 508,
 					"width": 90,
 					"height": 32,
 					"events": [
@@ -201,7 +204,7 @@
 					"type": "button",
 					"text": "すべて表示",
 					"left": 240,
-					"top": 460,
+					"top": 508,
 					"width": 100,
 					"height": 32,
 					"events": [
@@ -214,7 +217,7 @@
 					"type": "button",
 					"text": "在庫不足",
 					"left": 350,
-					"top": 460,
+					"top": 508,
 					"width": 90,
 					"height": 32,
 					"events": [
@@ -228,7 +231,7 @@
 					"text": "メニュー",
 					"left": 660,
 					"top": 460,
-					"width": 80,
+					"width": 100,
 					"height": 32,
 					"events": [
 						"onClick"
