@@ -117,6 +117,34 @@ colored banner need `"fill": "transparent"`.
   dark-mode toggle (byte-identical captures despite
   `AppleInterfaceStyle=Dark`); the 4D-level scheme switch always renders.
 
+## 9. `4dform` — turn the layout check into a done-gate step (process)
+
+Every geometry failure in this port was already documented in the
+skillset — the "check every adjacent pair" pitfall, the ≈ 15 px scroll
+bar reserve in `listbox.md`, `rowHeight` as a string — yet the shipped
+forms still overlapped (the menu button left behind by a batch footer
+move) and still showed a horizontal scroll bar (column widths 710 px in
+a 720 px list box). Reading the rule once does not prevent violating it
+two rounds later; only a mechanical gate does. Committed to the PR
+branch (`fa695ec`):
+
+- `form_layout_calc.py` now also checks list box column width/minWidth
+  sums against width − ~15 px (skipped when `scrollbarHorizontal` is
+  `"hidden"`), exiting non-zero like the overlap check; verified against
+  both historical mistakes in this repository's git history
+  (`partList x btnMenu: 100px horizontally, 32px vertically` and
+  `column widths sum 710 > 705`).
+- `SKILL.md` Definition of Done gains step 4: run the layout check for
+  every form whose geometry changed.
+- `layout.md` gains a "Scripted geometry edits" section: select batch
+  targets by geometric extent, never by a hand-written predicate; print
+  the selected set; re-run the checker after every scripted edit;
+  verify capture size = content extent + margins.
+
+The general lesson recorded here: when a mistake matches a documented
+rule, the fix is not another paragraph — it is wiring the rule into the
+gate that runs unconditionally.
+
 ## Not proposed (project-specific, documented in FINDINGS.md instead)
 
 - The orphan-FK handling (`*FmRef` verbatim token columns) — a porting
