@@ -230,7 +230,7 @@
 					"type": "button",
 					"text": "メニュー",
 					"left": 660,
-					"top": 460,
+					"top": 508,
 					"width": 100,
 					"height": 32,
 					"events": [
